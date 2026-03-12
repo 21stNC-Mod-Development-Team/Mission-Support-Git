@@ -1,0 +1,10 @@
+class CfgFunctions {
+    class DRT_sectorControl {
+        class sectorControl {
+            file = "functions";
+            class init {};
+            class setupSectors {};
+            class sectorCaptured {};
+        };
+    };
+};
